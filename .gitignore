@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDEs and Editors
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Matplotlib/Output figures (except the curated elbow plot)
+# To ignore future output runs, but keep our main demonstration:
+# !elbow_plot.png
+
+# OS-specific
+.DS_Store
+Thumbs.db
+config.bat
+node_modules
